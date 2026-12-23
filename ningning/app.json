@@ -1,0 +1,17 @@
+{
+ "name": "甯甯的手繪遊戲",
+ "short_name": "甯甯的遊戲",
+ "start_url": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#2c7fc0",
+ "theme_color": "#2c7fc0",
+ "icons": [
+  {
+   "src": "icon.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
